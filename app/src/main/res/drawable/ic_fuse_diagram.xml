@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="190dp"
+    android:viewportWidth="320"
+    android:viewportHeight="190">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M34,0 L286,0 A34,34 0 0,1 320,34 L320,156 A34,34 0 0,1 286,190 L34,190 A34,34 0 0,1 0,156 L0,34 A34,34 0 0,1 34,0 Z" />
+
+    <!-- الأسلاك -->
+    <path android:fillColor="#8C8C8C" android:pathData="M24,58 L90,58 L90,66 L24,66 Z" />
+    <path android:fillColor="#8C8C8C" android:pathData="M230,58 L296,58 L296,66 L230,66 Z" />
+
+    <!-- الغطاء المعدني الأيسر والأيمن -->
+    <path android:fillColor="#9E9E9E" android:pathData="M90,42 L116,42 L116,82 L90,82 Z" />
+    <path android:fillColor="#9E9E9E" android:pathData="M204,42 L230,42 L230,82 L204,82 Z" />
+
+    <!-- الأنبوب الزجاجي الشفاف -->
+    <path android:fillColor="#F5F9FA" android:strokeColor="#BDBDBD" android:strokeWidth="2" android:pathData="M116,44 L204,44 L204,80 L116,80 Z" />
+
+    <!-- سلك الانصهار الداخلي -->
+    <path android:strokeColor="#D84315" android:strokeWidth="2.5" android:pathData="M116,62 L204,62" />
+
+    <!-- الرمز الهندسي للفيوز -->
+    <path android:strokeColor="#4A4A4A" android:strokeWidth="4.5" android:pathData="M78,136 L242,136" />
+    <path android:strokeColor="#4A4A4A" android:strokeWidth="4.5" android:pathData="M124,120 L196,120 L196,152 L124,152 Z" />
+</vector>

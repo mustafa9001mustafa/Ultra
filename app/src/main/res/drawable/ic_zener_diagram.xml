@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="190dp"
+    android:viewportWidth="320"
+    android:viewportHeight="190">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M34,0 L286,0 A34,34 0 0,1 320,34 L320,156 A34,34 0 0,1 286,190 L34,190 A34,34 0 0,1 0,156 L0,34 A34,34 0 0,1 34,0 Z" />
+
+    <!-- الأسلاك -->
+    <path android:fillColor="#8C8C8C" android:pathData="M22,58 L105,58 L105,66 L22,66 Z M215,58 L298,58 L298,66 L215,66 Z" />
+    <!-- جسم زينر الزجاجي البرتقالي -->
+    <path android:fillColor="#E65100" android:pathData="M105,45 L215,45 L215,79 L105,79 Z" />
+    <path android:fillColor="#FF8A65" android:pathData="M108,49 L212,49 L212,55 L108,55 Z" />
+    <!-- الحلقة السوداء للكاثود -->
+    <path android:fillColor="#1A1A1A" android:pathData="M188,45 L202,45 L202,79 L188,79 Z" />
+
+    <!-- الرمز الهندسي لزينر (حرف Z في خط الكاثود) -->
+    <path android:strokeColor="#4A4A4A" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M78,136 L138,136 M182,136 L242,136" />
+    <path android:strokeColor="#4A4A4A" android:strokeWidth="5" android:strokeLineJoin="round" android:pathData="M138,114 L138,158 L180,136 Z" />
+    <path android:strokeColor="#4A4A4A" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M170,110 L182,114 L182,158 L194,162" />
+</vector>

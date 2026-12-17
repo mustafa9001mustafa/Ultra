@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/card_main"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/toolbarTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/firjar_bold"
+            android:text="@string/checking_resistors"
+            android:textColor="@color/text_white"
+            android:textSize="18sp" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <LinearLayout
+        android:id="@+id/bandCountGroup"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_band_selector"
+        android:orientation="horizontal"
+        android:padding="4dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <TextView
+            android:id="@+id/btn3Bands"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:fontFamily="@font/firjar_bold"
+            android:gravity="center"
+            android:text="@string/bands_3"
+            android:textColor="@color/text_white"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/btn4Bands"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_band_selector"
+            android:backgroundTint="@color/accent_yellow"
+            android:fontFamily="@font/firjar_bold"
+            android:gravity="center"
+            android:text="@string/bands_4"
+            android:textColor="@color/text_dark"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/btn5Bands"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:fontFamily="@font/firjar_bold"
+            android:gravity="center"
+            android:text="@string/bands_5"
+            android:textColor="@color/text_white"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/btn6Bands"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:fontFamily="@font/firjar_bold"
+            android:gravity="center"
+            android:text="@string/bands_6"
+            android:textColor="@color/text_white"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/resistorPreviewCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        app:cardBackgroundColor="@color/card_main"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="4dp"
+        app:layout_constraintTop_toBottomOf="@id/bandCountGroup">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:id="@+id/tvResistorResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/firjar_bold"
+                android:text="1 KΩ ± 5%"
+                android:textColor="@color/accent_yellow"
+                android:textSize="22sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <View
+                    android:layout_width="36dp"
+                    android:layout_height="6dp"
+                    android:background="#8E94A5" />
+
+                <LinearLayout
+                    android:layout_width="220dp"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_resistor_body"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="18dp">
+
+                    <View
+                        android:id="@+id/bandView1"
+                        android:layout_width="12dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="10dp"
+                        android:background="#6D4C41" />
+
+                    <View
+                        android:id="@+id/bandView2"
+                        android:layout_width="12dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="10dp"
+                        android:background="#000000" />
+
+                    <View
+                        android:id="@+id/bandView3"
+                        android:layout_width="12dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="10dp"
+                        android:background="#000000"
+                        android:visibility="gone" />
+
+                    <View
+                        android:id="@+id/bandViewMul"
+                        android:layout_width="12dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="24dp"
+                        android:background="#E53935" />
+
+                    <View
+                        android:id="@+id/bandViewTol"
+                        android:layout_width="12dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="10dp"
+                        android:background="#D4AF37" />
+
+                    <View
+                        android:id="@+id/bandViewTC"
+                        android:layout_width="12dp"
+                        android:layout_height="match_parent"
+                        android:background="#6D4C41"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="36dp"
+                    android:layout_height="6dp"
+                    android:background="#8E94A5" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <ScrollView
+        android:id="@+id/bandsScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="10dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toTopOf="@id/btnCalculate"
+        app:layout_constraintTop_toBottomOf="@id/resistorPreviewCard">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/rowBand1"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_band_selector"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/firjar_bold"
+                    android:text="@string/band_1"
+                    android:textColor="@color/text_white"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvBand1Value"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="#6D4C41"
+                    android:fontFamily="@font/firjar_bold"
+                    android:gravity="center"
+                    android:minWidth="96dp"
+                    android:paddingHorizontal="12dp"
+                    android:text="1 (Brown)"
+                    android:textColor="@android:color/white"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowBand2"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_band_selector"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/firjar_bold"
+                    android:text="@string/band_2"
+                    android:textColor="@color/text_white"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvBand2Value"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="#000000"
+                    android:fontFamily="@font/firjar_bold"
+                    android:gravity="center"
+                    android:minWidth="96dp"
+                    android:paddingHorizontal="12dp"
+                    android:text="0 (Black)"
+                    android:textColor="@android:color/white"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowBand3"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_band_selector"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/firjar_bold"
+                    android:text="@string/band_3"
+                    android:textColor="@color/text_white"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvBand3Value"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="#000000"
+                    android:fontFamily="@font/firjar_bold"
+                    android:gravity="center"
+                    android:minWidth="96dp"
+                    android:paddingHorizontal="12dp"
+                    android:text="0 (Black)"
+                    android:textColor="@android:color/white"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowMultiplier"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_band_selector"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/firjar_bold"
+                    android:text="@string/multiplier"
+                    android:textColor="@color/text_white"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvMultiplierValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="#E53935"
+                    android:fontFamily="@font/firjar_bold"
+                    android:gravity="center"
+                    android:minWidth="96dp"
+                    android:paddingHorizontal="12dp"
+                    android:text="×100 Ω"
+                    android:textColor="@android:color/white"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowTolerance"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_band_selector"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/firjar_bold"
+                    android:text="@string/tolerance"
+                    android:textColor="@color/text_white"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvToleranceValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="#D4AF37"
+                    android:fontFamily="@font/firjar_bold"
+                    android:gravity="center"
+                    android:minWidth="96dp"
+                    android:paddingHorizontal="12dp"
+                    android:text="± 5%"
+                    android:textColor="@android:color/black"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowTC"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_band_selector"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/firjar_bold"
+                    android:text="@string/temp_coeff"
+                    android:textColor="@color/text_white"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvTCValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="#6D4C41"
+                    android:fontFamily="@font/firjar_bold"
+                    android:gravity="center"
+                    android:minWidth="96dp"
+                    android:paddingHorizontal="12dp"
+                    android:text="100 ppm/°C"
+                    android:textColor="@android:color/white"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/accent_yellow"
+        android:fontFamily="@font/firjar_bold"
+        android:text="@string/calculate_resistor"
+        android:textColor="@color/text_dark"
+        android:textSize="16sp"
+        app:cornerRadius="16dp"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

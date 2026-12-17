@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M42,0 L278,0 A42,42 0 0,1 320,42 L320,278 A42,42 0 0,1 278,320 L42,320 A42,42 0 0,1 0,278 L0,42 A42,42 0 0,1 42,0 Z" />
+
+    <group android:pivotX="160" android:pivotY="160" android:rotation="-24">
+        <!-- الأرجل العلوية والسفلية -->
+        <path android:fillColor="#9E9E9E" android:pathData="M95,88 L108,88 L108,115 L95,115 Z M132,88 L145,88 L145,115 L132,115 Z M170,88 L183,88 L183,115 L170,115 Z M208,88 L221,88 L221,115 L208,115 Z M95,205 L108,205 L108,232 L95,232 Z M132,205 L145,205 L145,232 L132,232 Z M170,205 L183,205 L183,232 L170,232 Z M208,205 L221,205 L221,232 L208,232 Z" />
+        <!-- جسم الشريحة -->
+        <path android:fillColor="#212124" android:pathData="M75,115 L245,115 A6,6 0 0,1 251,121 L251,199 A6,6 0 0,1 245,205 L75,205 A6,6 0 0,1 69,199 L69,121 A6,6 0 0,1 75,115 Z" />
+        <!-- علامة Pin 1 -->
+        <path android:fillColor="#424242" android:pathData="M92,175 A9,9 0 1,0 92,193 A9,9 0 1,0 92,175 Z" />
+        <path android:strokeColor="#BDBDBD" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M115,148 L215,148 M115,168 L185,168" />
+    </group>
+</vector>

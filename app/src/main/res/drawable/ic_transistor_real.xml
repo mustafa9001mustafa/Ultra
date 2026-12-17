@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M42,0 L278,0 A42,42 0 0,1 320,42 L320,278 A42,42 0 0,1 278,320 L42,320 A42,42 0 0,1 0,278 L0,42 A42,42 0 0,1 42,0 Z" />
+
+    <group android:pivotX="160" android:pivotY="160" android:rotation="-20">
+        <!-- المشتت المعدني العلوي -->
+        <path android:fillColor="#90A4AE" android:pathData="M110,55 L210,55 L210,95 L110,95 Z" />
+        <path android:fillColor="#DCDCDC" android:pathData="M160,64 A12,12 0 1,0 160,88 A12,12 0 1,0 160,64 Z" />
+        <!-- الجسم الأسود -->
+        <path android:fillColor="#212124" android:pathData="M105,95 L215,95 L215,185 L105,185 Z" />
+        <path android:strokeColor="#B0BEC5" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M125,125 L195,125 M125,145 L175,145" />
+        <!-- الأرجل الثلاثة (G - D/C - S/E) -->
+        <path android:fillColor="#8E8E93" android:pathData="M124,185 L134,185 L134,270 L124,270 Z" />
+        <path android:fillColor="#8E8E93" android:pathData="M155,185 L165,185 L165,270 L155,270 Z" />
+        <path android:fillColor="#8E8E93" android:pathData="M186,185 L196,185 L196,270 L186,270 Z" />
+    </group>
+</vector>

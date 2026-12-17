@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="190dp"
+    android:viewportWidth="320"
+    android:viewportHeight="190">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M34,0 L286,0 A34,34 0 0,1 320,34 L320,156 A34,34 0 0,1 286,190 L34,190 A34,34 0 0,1 0,156 L0,34 A34,34 0 0,1 34,0 Z" />
+
+    <!-- قلب فيريت مع ملف نحاسي -->
+    <path android:fillColor="#424242" android:pathData="M95,45 L225,45 L225,65 L95,65 Z" />
+    <path android:strokeColor="#D84315" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M115,40 L115,70 M133,40 L133,70 M151,40 L151,70 M169,40 L169,70 M187,40 L187,70 M205,40 L205,70" />
+
+    <!-- الرمز الهندسي للملف (حلقات متصلة) -->
+    <path android:strokeColor="#4A4A4A" android:strokeWidth="4.5" android:strokeLineCap="round"
+        android:pathData="M78,142 L112,142 A12,14 0 0,1 136,142 A12,14 0 0,1 160,142 A12,14 0 0,1 184,142 A12,14 0 0,1 208,142 L242,142" />
+</vector>

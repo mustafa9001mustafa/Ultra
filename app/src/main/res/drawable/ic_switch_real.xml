@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M42,0 L278,0 A42,42 0 0,1 320,42 L320,278 A42,42 0 0,1 278,320 L42,320 A42,42 0 0,1 0,278 L0,42 A42,42 0 0,1 42,0 Z" />
+
+    <group android:pivotX="160" android:pivotY="160" android:rotation="-22">
+        <!-- القاعدة المعدنية -->
+        <path android:fillColor="#B0BEC5" android:pathData="M100,115 L220,115 A10,10 0 0,1 230,125 L230,215 A10,10 0 0,1 220,225 L100,225 A10,10 0 0,1 90,215 L90,125 A10,10 0 0,1 100,115 Z" />
+        <!-- الزر الأسود البارز -->
+        <path android:fillColor="#212121" android:pathData="M132,75 L188,75 L188,115 L132,115 Z" />
+        <path android:fillColor="#424242" android:pathData="M136,80 L184,80 L184,90 L136,90 Z" />
+        <!-- براغي التثبيت -->
+        <path android:fillColor="#37474F" android:pathData="M108,133 A6,6 0 1,0 108,145 A6,6 0 1,0 108,133 Z M212,133 A6,6 0 1,0 212,145 A6,6 0 1,0 212,133 Z M108,195 A6,6 0 1,0 108,207 A6,6 0 1,0 108,195 Z M212,195 A6,6 0 1,0 212,207 A6,6 0 1,0 212,195 Z" />
+        <!-- الأرجل الجانبية -->
+        <path android:fillColor="#78909C" android:pathData="M65,140 L90,140 L90,150 L65,150 Z M230,140 L255,140 L255,150 L230,150 Z" />
+    </group>
+</vector>

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ألترا سولار</string>
+
+    <string name="search_hint">بحث</string>
+    <string name="settings">الإعدادات</string>
+    <string name="language">اللغة</string>
+    <string name="dark_mode">الوضع الداكن</string>
+    <string name="support_me">ادعمني</string>
+
+    <string name="resistor">مقاومة</string>
+    <string name="fuse">فيوز</string>
+    <string name="capacitors">مكثفات</string>
+    <string name="diode">دايود</string>
+    <string name="bridge">قنطرة توحيد</string>
+    <string name="ic">IC</string>
+    <string name="mosfet">موسفت (MOSFET)</string>
+    <string name="transistor">ترانزستور</string>
+    <string name="igbt">IGBT</string>
+    <string name="inductors">محثات</string>
+    <string name="coils">ملفات</string>
+    <string name="transformer">محول كهربائي</string>
+    <string name="relay">ريلاي</string>
+    <string name="ldr">مقاومة ضوئية (LDR)</string>
+    <string name="varistor">فاريستور</string>
+    <string name="zener_diode">زينر دايود</string>
+    <string name="amplifier">مضخم</string>
+    <string name="led">ليد</string>
+    <string name="switch_component">مفتاح</string>
+    <string name="ntc">مقاومة حرارية (NTC)</string>
+    <string name="thermistor">ثرمستور</string>
+
+    <string name="checking_resistors">فحص المقاومات</string>
+    <string name="battery">البطارية</string>
+    <string name="solar">الطاقة الشمسية</string>
+    <string name="videos">الفيديوهات</string>
+    <string name="cables">الكيبلات</string>
+    <string name="solar_panel">لوح شمسي</string>
+    <string name="electricity">الكهرباء</string>
+    <string name="news">الأخبار</string>
+
+    <string name="my_video">فيديوهاتي</string>
+    <string name="how_to_increase_cell_production">كيف تزيد من إنتاجية الخلايا؟</string>
+
+    <string name="dark_mode_on">تشغيل</string>
+    <string name="dark_mode_off">إيقاف</string>
+
+    <string name="video_placeholder">صورة مصغرة للفيديو</string>
+    <string name="news_placeholder">خبر</string>
+    <string name="file_placeholder">ملف</string>
+
+    <string name="ads">إعلان</string>
+
+    <string name="home">الرئيسية</string>
+    <string name="files">الملفات</string>
+    <string name="electronics">الإلكترونيات</string>
+    <string name="dummy_button">زر تجريبي</string>
+    <string name="dummy_content">محتوى\nملء الشاشة</string>
+    <string name="search">فحص</string>
+    <string name="cable">كيبل</string>
+    <string name="training">التدريب</string>
+    <string name="skip">تخطي</string>
+
+    <string name="training_paths">مسارات التدريب</string>
+    <string name="training_subtitle">تدرّج في تعلم أنظمة الطاقة الشمسية والبطاريات والكهرباء</string>
+    <string name="level_1_tag">المستوى الأول • مبتدئ</string>
+    <string name="level_1_lessons">8 دروس</string>
+    <string name="level_1_title">أساسيات الكهرباء والطاقة الشمسية</string>
+    <string name="level_1_desc">مفاهيم الفولت والأمبير، مكونات المنظومة، وأنواع الألواح</string>
+
+    <string name="level_2_tag">المستوى الثاني • متوسط</string>
+    <string name="level_2_lessons">10 دروس</string>
+    <string name="level_2_title">حساب الأحمال وتصميم المنظومات</string>
+    <string name="level_2_desc">تحجيم البطاريات، مقاطع الكابلات، وتوصيل التوالي والتوازي</string>
+
+    <string name="level_3_tag">المستوى الثالث • متقدم</string>
+    <string name="level_3_lessons">12 درس</string>
+    <string name="level_3_title">الأنظمة الهجينة وصيانة الأعطال</string>
+    <string name="level_3_desc">برمجة الإنفرترات، أنظمة الليثيوم BMS، والحماية الكهربائية</string>
+
+    <!-- Electronics Fragment -->
+    <string name="beginner_level_title">مستوى المبتدئ</string>
+    <string name="beginner_intro">مدخلك الأول لعالم الإلكترونيات: كيف تقرأ اللوحة الإلكترونية وتفهم وظيفة كل قطعة قبل البدء بالتطبيق العملي.</string>
+    <string name="beginner_details">مرحباً بك في عالم الإلكترونيات! إذا كانت هذه هي المرة الأولى التي ترى فيها لوحة إلكترونية (PCB)، فلا تقلق من كثرة القطع الصغيرة؛ فكل دائرة مهما بدت معقدة تتكون من عائلات بسيطة من العناصر:\n\n1. كيف تفهم أي قطعة إلكترونية؟\n• الشكل والرمز على اللوحة: ستجد بجانب كل قطعة حرفاً ورموزاً مطبوعة باللون الأبيض (مثل R للمقاومة، C للمكثف، D للدايود، Q للترانزستور، U للدوائر المتكاملة).\n• عدد الأرجل (الأطراف): العناصر ذات الطرفين غالباً ما تنظم التيار أو تخزنه، بينما العناصر ذات الثلاثة أطراف أو أكثر تقوم بالتحكم والتبديل أو المعالجة الذكية.\n\n2. القاعدة الذهبية للمبتدئين:\n• عناصر الحماية: تأتي دائماً عند مدخل الكهرباء (مثل الفيوز والفاريستور) لحماية الجهاز من الاحتراق.\n• عناصر التنظيم: تقلل الجهد أو تمنع رجوع التيار في الاتجاه الخاطئ (مثل المقاومات والدايود).\n• عناصر التخزين: تحتفظ بالشحنة الكهربائية مؤقتاً لتنعيم التيار (مثل المكثفات والملفات).\n\n3. كيف تبدأ التعلم خطوة بخطوة؟\nابدأ بتصفح (المستوى السهل) بالأسفل لتتعرف على شكل ووظيفة أبسط 6 قطع، ثم انتقل تدريجياً للمستوى المتوسط فالصعب.</string>
+
+    <string name="easy_level_title">المستوى السهل</string>
+    <string name="easy_summary">المكونات الإلكترونية الأساسية: تضم العناصر الأولية للتحكم في التيار والجهد والحماية الأولية في الدوائر الكهربائية (6 عناصر).</string>
+
+    <string name="medium_level_title">المستوى المتوسط</string>
+    <string name="medium_summary">مكونات الاستشعار والتحكم والحث: تشمل الحساسات الضوئية والحرارية، الملفات، والمرحلات الكهرومغناطيسية لتنظيم الجهد (7 عناصر).</string>
+
+    <string name="hard_level_title">المستوى الصعب</string>
+    <string name="hard_summary">مكونات القدرة والدوائر المتكاملة: تشمل ترانزستورات القدرة العالية (MOSFET/IGBT)، الدوائر المتكاملة، المحولات، والمضخمات (6 عناصر).</string>
+
+    <!-- Home & Solar -->
+    <string name="ai_ultra_one">الذكاء الاصطناعي ألترا</string>
+    <string name="chat">تحدث</string>
+    <string name="solar_history_text">بدأ تاريخ الطاقة الشمسية عام 1839 عندما اكتشف إدموند بيكريل التأثير الكهروضوئي، وتبعتها أول خلية سيليكون عملية عام 1954. تُصنع الخلايا بتنقية السيليكون وصهره وتقطيعه إلى رقائق رقيقة مطعّمة بالفوسفور والبورون لتوليد مجال كهربائي. يتكون اللوح الشمسي من: خلايا السيليكون، زجاج مقوّى، طبقة حماية EVA، غطاء خلفي، إطار ألمنيوم، وصندوق توصيل.</string>
+
+
+    <string name="onboarding_solar_desc">الشحن بالطاقة الشمسية صديق للبيئة، يقلل من تكاليف الكهرباء، ويوفر طاقة متجددة نظيفة لمنزلك.</string>
+    <string name="polycrystalline">متعدد البلورات (Polycrystalline)</string>
+
+    <string name="solar_info_1">بدأ تاريخ الطاقة الشمسية عام 1839 عندما اكتشف إدموند بيكريل التأثير الكهروضوئي، وتبعتها أول خلية سيليكون عملية عام 1954. تُصنع الخلايا بتنقية السيليكون وصهره وتقطيعه إلى رقائق رقيقة مطعّمة بالفوسفور والبورون لتوليد مجال كهربائي. يتكون اللوح الشمسي من: خلايا السيليكون، زجاج مقوّى، طبقة حماية EVA، غطاء خلفي، إطار ألمنيوم، وصندوق توصيل.</string>
+
+    <string name="cable_info_1">كيبلات الطاقة والأسلاك الكهربائية هي موصلات تُستخدم لنقل الكهرباء بأمان. الأسلاك عبارة عن موصل واحد، بينما تتكون الكيبلات من عدة أسلاك معزولة. تُصنع من النحاس أو الألمنيوم، وتُغطى بعازل PVC أو XLPE للحماية من الحرارة والرطوبة والتآكل.</string>
+
+    <string name="cable_info_2">• أنظمة قياس مقاطع الأسلاك:\n• نظام AWG (الأمريكي): الأرقام الأصغر تعني سلكاً أسمك وقدرة تحمل تيار أعلى (مثلاً 10 AWG أسمك من 14 AWG).\n• النظام المتري (MM²): يُقاس بالمليمتر المربع (مثلاً 1.5 مم² للإنارة، 2.5 مم² للأباريز، و 4-6 مم² للمكيفات والألواح الشمسية).</string>
+
+    <string name="battery_info_1">تخزن البطاريات الشمسية الطاقة الكهربائية الفائضة المولدة من الألواح الشمسية لاستخدامها ليلاً أو أثناء انقطاع الكهرباء. تحوّل الطاقة الكيميائية إلى تيار مستمر (DC)، وتُصنف حسب السعة (Ah أو kWh)، والجهد (12V, 24V, 48V)، وعمق التفريغ (DoD).</string>
+
+
+    <string name="dc_solar_cables">كيبلات الطاقة الشمسية (DC)</string>
+    <string name="building_wires">أسلاك المباني</string>
+    <string name="flexible_cables">الكيبلات المرنة</string>
+
+    <!-- أنواع الألواح الشمسية -->
+    <string name="monocrystalline">أحادي البلورات (Monocrystalline)</string>
+    <string name="polycrystalline_upper">متعدد البلورات (Polycrystalline)</string>
+    <string name="bifacial_panels">ألواح ثنائية الوجه (Bifacial)</string>
+    <string name="hjt">ألواح HJT الهجينة</string>
+    <string name="perc">ألواح PERC</string>
+    <string name="thin_film_panels">ألواح الرقيقة (Thin Film)</string>
+    <string name="pipv">ألواح مدمجة (BIPV/PIPV)</string>
+
+    <string name="battery_acid">بطارية أسيد (سائلة)</string>
+    <string name="battery_agm">بطارية AGM</string>
+    <string name="battery_gel">بطارية جل (GEL)</string>
+    <string name="battery_carbon">بطارية كربون (Carbon)</string>
+    <string name="battery_tubular">بطارية أنبوبية (Tubular)</string>
+    <string name="battery_lithium_ion">ليثيوم أيون (Lithium-Ion)</string>
+    <string name="battery_lithium_polymer">ليثيوم بوليمر (LiPo)</string>
+    <string name="battery_lifepo4">فوسفات الحديد الليثيوم (LiFePO4)</string>
+    <string name="battery_alkaline">بطارية قلوية (Alkaline)</string>
+    <string name="battery_nicd">نيكل كادميوم (NiCd)</string>
+
+
+    <string name="next">التالي</string>
+    <string name="previous">السابق</string>
+
+    <string name="onboarding_desc_1">الشحن بالطاقة الشمسية صديق للبيئة، يقلل تكاليف الكهرباء، ويستخدم ضوء الشمس المجاني لتشغيل أجهزتك في أي مكان بنظافة.</string>
+    <string name="onboarding_desc_2">تمدنا الكهرباء بالطاقة في حياتنا اليومية، وتشغّل التكنولوجيا والخدمات الأساسية، وتدفع عجلة التقدم في المجتمع الحديث.</string>
+    <string name="onboarding_desc_3">يرفع هذا التطبيق مستوى الوعي حول الكهرباء والطاقة الشمسية، ويعزز استخدام الطاقة النظيفة ويساعدك على توفير الطاقة يومياً.</string>
+    <string name="solar_file_all">ملفات الطاقة الشمسية الشاملة</string>
+
+    <string name="resistor_bands_count">عدد ألوان المقاومة</string>
+    <string name="bands_3">3 ألوان</string>
+    <string name="bands_4">4 ألوان</string>
+    <string name="bands_5">5 ألوان</string>
+    <string name="bands_6">6 ألوان</string>
+    <string name="band_1">اللون الأول</string>
+    <string name="band_2">اللون الثاني</string>
+    <string name="band_3">اللون الثالث</string>
+    <string name="multiplier">معامل الضرب</string>
+    <string name="tolerance">نسبة الخطأ</string>
+    <string name="temp_coeff">المعامل الحراري</string>
+    <string name="calculate_resistor">احسب قيمة المقاومة</string>
+
+    <string name="end">إنهاء</string>
+    <string name="complete">مكتمل</string>
+
+    <string name="diode_step1_title">ما هو الدايود (الصمام الثنائي)</string>
+    <string name="diode_step2_desc">الدايود هو عنصر إلكتروني شبه موصل يسمح بمرور التيار الكهربائي في اتجاه واحد فقط. يتكون من طرفين: الأنود (الموجب) والكاثود (السالب). يُعد أساسياً لتحويل التيار المتردد إلى مستمر (التقويم) وحماية الدوائر من الجهد العكسي.</string>
+    <string name="diode_step3_title">كيفية فحصه</string>
+    <string name="diode_step4_desc">1. اضبط قرص الملتيميتر على وضع الدايود (رمز الصمام الثنائي).\n\n2. وصّل السلك الأحمر بالأنود (+) والأسود بالكاثود (-).\n\n3. الانحياز الأمامي: يُظهر هبوطاً في الجهد (حوالي 0.5 إلى 0.7 فولت للسيليكون).\n\n4. اعكس الأطراف: يجب أن تُظهر الشاشة (OL) دائرة مفتوحة.\n\nإذا أصدر صوت صفير أو أظهر قراءة في الاتجاهين، فالدايود تالف.</string>
+    <string name="diode_step5_title">أين يوجد هذا الدايود</string>
+    <string name="diode_step6_desc">1. يوجد الدايود في معظم الأجهزة الإلكترونية تقريباً:\n• مزودات الطاقة والشواحن: تحويل التيار المتردد إلى مستمر.\n• الهواتف والحواسيب: إدارة الطاقة وحماية الدوائر.\n• الشاشات والتلفاز: الإضاءة الخلفية (LED).\n• الألواح الشمسية: منع رجوع التيار العكسي.\n• الميكروويف والراوتر: تنظيم الجهد.</string>
+
+    <string name="diode_quiz_title">ما هو الدايود</string>
+    <string name="diode_quiz_opt1">يسمح بمرور التيار في اتجاه واحد فقط</string>
+    <string name="diode_quiz_opt2">عنصر ذو طرفين يمنع مرور التيار العكسي</string>
+    <string name="diode_quiz_opt3">يحوّل التيار المتردد إلى تيار مستمر</string>
+    <string name="level_progress">المستوى 1 / 8</string>
+
+    <string name="competition_level_title">🏆 التحدي (100 سؤال)</string>
+    <string name="competition_summary">اختبر مهارتك في العناصر الإلكترونية عبر 3 مستويات (اختر، صح وخطأ، وترتيب 4 عناصر). احصل على 20 إجابة صحيحة لفتح المستوى التالي!</string>
+
+    <string name="comp_level_1_title">المستوى 1 (30 سؤال)</string>
+    <string name="comp_level_2_title">المستوى 2 (35 سؤال)</string>
+    <string name="comp_level_3_title">المستوى 3 (35 سؤال)</string>
+    <string name="comp_start">ابدأ</string>
+    <string name="comp_locked">مقفل 🔒</string>
+    <string name="comp_score_label">النتيجة: %1$d</string>
+    <string name="comp_screen_title">المسابقة - المستوى %1$d</string>
+    <string name="comp_unlock_hint">احصل على 20 إجابة صحيحة في المستوى %1$d لفتحه</string>
+    <string name="comp_level_completed">اكتمل المستوى %1$d من المسابقة!</string>
+    <string name="comp_level_unlocked_msg">أحسنت! تم فتح المستوى %1$d بنجاح.</string>
+    <string name="comp_all_levels_completed">رائع! لقد أتممت جميع مستويات المسابقة بنجاح!</string>
+    <string name="comp_level_failed">لم تجتز المستوى %1$d</string>
+    <string name="comp_level_retry_msg">تحتاج إلى 20 إجابة صحيحة على الأقل للانتقال للمستوى التالي.\nسيتم إعادة هذا المستوى عند المحاولة القادمة.</string>
+
+    <string name="comp_matching_instruction">اضغط على العنصر في اليسار، ثم اختر التعريف المناسب له في اليمين.</string>
+
+    <string name="onboarding_welcome_title">أهلاً بك في ألترا!</string>
+    <string name="onboarding_welcome_desc">رفيقك الذكي لتعلم الإلكترونيات، الطاقة الشمسية، وفحص الدوائر خطوة بخطوة.</string>
+
+    <string name="electronics_locked_msg">يجب إنجاز المستوى الأول من المسابقة لفتح واجهة الإلكترونيات</string>
+
+    <string name="course_map_title">خريطة المستوى 1 (20 محطة)</string>
+    <string name="ultra_one_name">ULTRA ONE</string>
+    <string name="course_map_completed_all">مبارك التخرج! أتممت المحطات الـ 20 وفتحت المستوى الثاني بنجاح.</string>
+    <string name="course_map_next_hint">اضغط على المحطة %1$d: %2$s</string>
+    <string name="station_locked_toast">أكمل المحطة رقم %1$d أولاً لفتح هذه المحطة!</string>
+    <string name="level2_locked_toast">أكمل جميع محطات المستوى الأول (20 محطة) لفتح المستوى الثاني</string>
+    <string name="level3_locked_toast">أكمل المستوى الثاني أولاً لفتح المستوى الثالث</string>
+    <string name="station_header_format">محطة %1$d / 20 • %2$s</string>
+    <string name="btn_next_station">المحطة التالية ←</string>
+    <string name="btn_view_certificate">عرض شهادة إتمام الكورس ★</string>
+    <string name="workshop_found_counter">تم العثور على: %1$d / %2$d</string>
+    <string name="hotspot_wrong_hint">اقرأ الملصق الأزرق في الأعلى بدقة ثم اضغط على القيمة المطلوبة!</string>
+    <string name="drag_drop_hint">اسحب الخيار الصحيح أو اضغط عليه:\n%1$s</string>
+    <string name="drag_wrong_hint">اختيار غير مناسب لهذا الحمل! جرّب خياراً آخر.</string>
+    <string name="circuit_board_ready">⚡ لوحة التجارب جاهزة — اختر الإجراء من الأسفل</string>
+    <string name="meter_target_label">الهدف: %1$s</string>
+    <string name="meter_mode_label">الوضع: %1$s</string>
+    <string name="meter_ready_text">0.00 READY</string>
+    <string name="btn_probe_text">⚡ لمس أطراف القياس (Probe)</string>
+    <string name="btn_swap_polarity"> عكس أطراف المجسات (الأحمر والأسود)</string>
+    <string name="polarity_reversed_hint">ظهرت علامة السالب (-) على الشاشة! الأطراف معكوسة، اضغط زر (عكس أطراف المجسات)!</string>
+    <string name="meter_wrong_mode_hint">وضع القياس غير صحيح لهذه القطعة، غيّر القرص وأعد المحاولة!</string>
+    <string name="ultra_angry_title">ULTRA ONE غاضب!</string>
+    <string name="meter_exploded_msg">لقد أتلفت جهاز القياس بسبب الاختيار الخاطئ!\nسيتم إخراجك لإعادة المحطة من البداية.</string>
+    <string name="cert_title"> شهادة إتمام المستوى الأول</string>
+    <string name="cert_body">يشهد مساعد الذكاء الاصطناعي ULTRA ONE بأنك أتممت بنجاح 20 محطة تدريبية في أساسيات الكهرباء، الطاقة الشمسية، فحص الملتيميتر، وتركيب المنظومات.</string>
+    <string name="btn_claim_cert">العودة وفتح المستوى الثاني ←</string>
+</resources>

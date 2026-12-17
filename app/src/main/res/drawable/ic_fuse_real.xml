@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M42,0 L278,0 A42,42 0 0,1 320,42 L320,278 A42,42 0 0,1 278,320 L42,320 A42,42 0 0,1 0,278 L0,42 A42,42 0 0,1 42,0 Z" />
+
+    <group android:pivotX="160" android:pivotY="160" android:rotation="-28">
+        <!-- جسم الزجاج -->
+        <path android:fillColor="#ECEFF1" android:strokeColor="#B0BEC5" android:strokeWidth="2" android:pathData="M85,130 L235,130 L235,190 L85,190 Z" />
+        <!-- لمعة زجاج -->
+        <path android:fillColor="#FFFFFF" android:pathData="M115,136 L205,136 L205,146 L115,146 Z" />
+        <!-- سلك الشعيرة الداخلي -->
+        <path android:strokeColor="#E65100" android:strokeWidth="3.5" android:pathData="M115,160 L205,160" />
+        <!-- الأطراف المعدنية -->
+        <path android:fillColor="#8E8E93" android:pathData="M75,128 L115,128 L115,192 L75,192 Z" />
+        <path android:fillColor="#8E8E93" android:pathData="M205,128 L245,128 L245,192 L205,192 Z" />
+        <path android:fillColor="#D1D1D6" android:pathData="M75,135 L115,135 L115,145 L75,145 Z" />
+        <path android:fillColor="#D1D1D6" android:pathData="M205,135 L245,135 L245,145 L205,145 Z" />
+    </group>
+</vector>

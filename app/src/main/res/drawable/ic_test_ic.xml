@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="175dp"
+    android:viewportWidth="320"
+    android:viewportHeight="175">
+    <path android:fillColor="#E9ECF2" android:pathData="M28,0 L292,0 A28,28 0 0,1 320,28 L320,147 A28,28 0 0,1 292,175 L28,175 A28,28 0 0,1 0,147 L0,28 A28,28 0 0,1 28,0 Z" />
+    <path android:fillColor="#F59E0B" android:pathData="M26,18 L102,18 A12,12 0 0,1 114,30 L114,145 A12,12 0 0,1 102,157 L26,157 A12,12 0 0,1 14,145 L14,30 A12,12 0 0,1 26,18 Z" />
+    <path android:fillColor="#1E293B" android:pathData="M22,25 L106,25 A6,6 0 0,1 112,31 L112,144 A6,6 0 0,1 106,150 L22,150 A6,6 0 0,1 16,144 L16,31 A6,6 0 0,1 22,25 Z" />
+    <path android:fillColor="#A7F3D0" android:pathData="M25,33 L103,33 L103,64 L25,64 Z" />
+    <!-- القراءة 0.62 -->
+    <path android:strokeColor="#064E3B" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M42,41 L52,41 L52,56 L42,56 Z M60,56 L60,56 M76,41 L67,41 L67,56 L76,56 L76,48 L67,48 M84,41 L94,41 L94,48 L84,48 L84,56 L94,56" />
+    <path android:fillColor="#334155" android:strokeColor="#94A3B8" android:strokeWidth="2" android:pathData="M64,74 A21,21 0 1,0 64,116 A21,21 0 1,0 64,74 Z" />
+    <path android:strokeColor="#F8FAFC" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M53,84 L75,106" />
+    <path android:fillColor="#EF4444" android:pathData="M42,128 A6,6 0 1,0 42,140 A6,6 0 1,0 42,128 Z" />
+    <path android:fillColor="#0F172A" android:strokeColor="#94A3B8" android:strokeWidth="1.5" android:pathData="M64,128 A6,6 0 1,0 64,140 A6,6 0 1,0 64,128 Z" />
+    <path android:fillColor="#64748B" android:pathData="M86,128 A6,6 0 1,0 86,140 A6,6 0 1,0 86,128 Z" />
+    <!-- شريحة IC -->
+    <path android:fillColor="#1E293B" android:pathData="M202,42 L278,42 L278,78 L202,78 Z" />
+    <path android:fillColor="#94A3B8" android:pathData="M210,30 L216,30 L216,42 L210,42 Z M228,30 L234,30 L234,42 L228,42 Z M246,30 L252,30 L252,42 L246,42 Z M264,30 L270,30 L270,42 L264,42 Z M210,78 L216,78 L216,92 L210,92 Z M228,78 L234,78 L234,92 L228,92 Z M246,78 L252,78 L252,92 L246,92 Z M264,78 L270,78 L270,92 L264,92 Z" />
+    <!-- المجسات على أرجل التغذية -->
+    <path android:strokeColor="#DC2626" android:strokeWidth="4" android:strokeLineCap="round" android:fillColor="@android:color/transparent" android:pathData="M42,134 C42,168 160,168 194,114" />
+    <path android:fillColor="#DC2626" android:pathData="M190,116 L201,106 L205,111 L194,121 Z" />
+    <path android:strokeColor="#64748B" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M203,108 L212,92" />
+    <path android:strokeColor="#1E293B" android:strokeWidth="4" android:strokeLineCap="round" android:fillColor="@android:color/transparent" android:pathData="M64,134 C85,172 255,172 276,116" />
+    <path android:fillColor="#1E293B" android:pathData="M272,119 L266,108 L272,105 L278,116 Z" />
+    <path android:strokeColor="#64748B" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M269,106 L267,92" />
+</vector>

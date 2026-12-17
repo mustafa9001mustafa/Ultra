@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="175dp"
+    android:viewportWidth="320"
+    android:viewportHeight="175">
+    <path android:fillColor="#E9ECF2" android:pathData="M28,0 L292,0 A28,28 0 0,1 320,28 L320,147 A28,28 0 0,1 292,175 L28,175 A28,28 0 0,1 0,147 L0,28 A28,28 0 0,1 28,0 Z" />
+    <path android:fillColor="#F59E0B" android:pathData="M26,18 L102,18 A12,12 0 0,1 114,30 L114,145 A12,12 0 0,1 102,157 L26,157 A12,12 0 0,1 14,145 L14,30 A12,12 0 0,1 26,18 Z" />
+    <path android:fillColor="#1E293B" android:pathData="M22,25 L106,25 A6,6 0 0,1 112,31 L112,144 A6,6 0 0,1 106,150 L22,150 A6,6 0 0,1 16,144 L16,31 A6,6 0 0,1 22,25 Z" />
+    <path android:fillColor="#A7F3D0" android:pathData="M25,33 L103,33 L103,64 L25,64 Z" />
+    <!-- القراءة 0.54 -->
+    <path android:strokeColor="#064E3B" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M42,41 L52,41 L52,56 L42,56 Z M60,56 L60,56 M76,41 L67,41 L67,48 L76,48 L76,56 L67,56 M84,41 L84,49 L94,49 M94,41 L94,56" />
+    <path android:fillColor="#334155" android:strokeColor="#94A3B8" android:strokeWidth="2" android:pathData="M64,74 A21,21 0 1,0 64,116 A21,21 0 1,0 64,74 Z" />
+    <path android:strokeColor="#F8FAFC" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M53,84 L75,106" />
+    <path android:fillColor="#EF4444" android:pathData="M42,128 A6,6 0 1,0 42,140 A6,6 0 1,0 42,128 Z" />
+    <path android:fillColor="#0F172A" android:strokeColor="#94A3B8" android:strokeWidth="1.5" android:pathData="M64,128 A6,6 0 1,0 64,140 A6,6 0 1,0 64,128 Z" />
+    <path android:fillColor="#64748B" android:pathData="M86,128 A6,6 0 1,0 86,140 A6,6 0 1,0 86,128 Z" />
+    <!-- قنطرة التوحيد -->
+    <path android:fillColor="#1E293B" android:pathData="M204,26 L276,26 A6,6 0 0,1 282,32 L282,76 L198,76 L198,32 A6,6 0 0,1 204,26 Z" />
+    <path android:fillColor="#E9ECF2" android:pathData="M240,36 A6,6 0 1,0 240,48 A6,6 0 1,0 240,36 Z" />
+    <path android:fillColor="#94A3B8" android:pathData="M210,76 L215,76 L215,114 L210,114 Z M228,76 L233,76 L233,114 L228,114 Z M246,76 L251,76 L251,114 L246,114 Z M264,76 L269,76 L269,114 L264,114 Z" />
+    <!-- المجسات -->
+    <path android:strokeColor="#DC2626" android:strokeWidth="4" android:strokeLineCap="round" android:fillColor="@android:color/transparent" android:pathData="M42,134 C42,168 160,168 192,124" />
+    <path android:fillColor="#DC2626" android:pathData="M188,126 L199,117 L203,122 L192,131 Z" />
+    <path android:strokeColor="#64748B" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M201,119 L210,110" />
+    <path android:strokeColor="#1E293B" android:strokeWidth="4" android:strokeLineCap="round" android:fillColor="@android:color/transparent" android:pathData="M64,134 C85,172 255,172 278,126" />
+    <path android:fillColor="#1E293B" android:pathData="M274,129 L268,118 L274,115 L280,126 Z" />
+    <path android:strokeColor="#64748B" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M271,116 L268,110" />
+</vector>

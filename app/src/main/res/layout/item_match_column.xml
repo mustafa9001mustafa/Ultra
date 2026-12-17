@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardMatchRoot"
+    android:layout_width="match_parent"
+    android:layout_height="74dp"
+    android:layout_marginBottom="10dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="4dp">
+
+    <TextView
+        android:id="@+id/tvMatchText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fontFamily="@font/firjar_bold"
+        android:gravity="center"
+        android:padding="8dp"
+        android:textColor="#1E293B"
+        android:textSize="12.5sp" />
+
+</androidx.cardview.widget.CardView>

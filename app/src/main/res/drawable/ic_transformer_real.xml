@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M42,0 L278,0 A42,42 0 0,1 320,42 L320,278 A42,42 0 0,1 278,320 L42,320 A42,42 0 0,1 0,278 L0,42 A42,42 0 0,1 42,0 Z" />
+
+    <group android:pivotX="160" android:pivotY="160" android:rotation="-18">
+        <!-- قلب الفيريت -->
+        <path android:fillColor="#37474F" android:pathData="M90,75 L230,75 L230,220 L90,220 Z" />
+        <!-- شريط العزل الأصفر -->
+        <path android:fillColor="#F9A825" android:pathData="M115,92 L205,92 L205,202 L115,202 Z" />
+        <path android:fillColor="#FBC02D" android:pathData="M115,92 L205,92 L205,112 L115,112 Z" />
+        <!-- الأرجل السفلية -->
+        <path android:fillColor="#8E8E93" android:pathData="M105,220 L114,220 L114,255 L105,255 Z M155,220 L164,220 L164,255 L155,255 Z M205,220 L214,220 L214,255 L205,255 Z" />
+    </group>
+</vector>

@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M42,0 L278,0 A42,42 0 0,1 320,42 L320,278 A42,42 0 0,1 278,320 L42,320 A42,42 0 0,1 0,278 L0,42 A42,42 0 0,1 42,0 Z" />
+
+    <group android:pivotX="160" android:pivotY="160" android:rotation="-24">
+        <!-- الأرجل -->
+        <path android:fillColor="#8E8E93" android:pathData="M140,180 L148,180 L148,285 L140,285 Z" />
+        <path android:fillColor="#8E8E93" android:pathData="M172,180 L180,180 L180,260 L172,260 Z" />
+        <!-- القبة -->
+        <path android:fillColor="#D32F2F" android:pathData="M120,115 A40,45 0 0,1 200,115 L200,172 L120,172 Z" />
+        <!-- قاعدة الليد -->
+        <path android:fillColor="#B71C1C" android:pathData="M112,168 L208,168 L208,182 L112,182 Z" />
+        <!-- لمعة الضوء -->
+        <path android:fillColor="#FF8A80" android:pathData="M135,95 A12,24 -15 0,1 148,135 A8,20 -15 0,0 135,95 Z" />
+    </group>
+</vector>

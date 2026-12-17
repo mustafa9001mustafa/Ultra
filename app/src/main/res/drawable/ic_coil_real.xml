@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M42,0 L278,0 A42,42 0 0,1 320,42 L320,278 A42,42 0 0,1 278,320 L42,320 A42,42 0 0,1 0,278 L0,42 A42,42 0 0,1 42,0 Z" />
+
+    <group android:pivotX="160" android:pivotY="160" android:rotation="-24">
+        <!-- الحلقة الفيريتية -->
+        <path android:fillColor="#37474F" android:pathData="M160,80 A75,75 0 1,0 160,230 A75,75 0 1,0 160,80 Z M160,115 A40,40 0 1,1 160,195 A40,40 0 1,1 160,115 Z" />
+        <!-- لفات السلك النحاسي -->
+        <path android:strokeColor="#BF360C" android:strokeWidth="9" android:strokeLineCap="round"
+            android:pathData="M120,85 L132,115 M145,78 L150,112 M175,78 L170,112 M200,85 L188,115 M95,120 L122,135 M225,120 L198,135 M95,180 L122,165 M225,180 L198,165" />
+    </group>
+</vector>

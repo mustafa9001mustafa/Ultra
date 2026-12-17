@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+
+    <path
+        android:fillColor="#DCDCDC"
+        android:pathData="M42,0 L278,0 A42,42 0 0,1 320,42 L320,278 A42,42 0 0,1 278,320 L42,320 A42,42 0 0,1 0,278 L0,42 A42,42 0 0,1 42,0 Z" />
+
+    <!-- الأسلاك المائلة -->
+    <path android:strokeColor="#8E8E8E" android:strokeWidth="8" android:strokeLineCap="round" android:pathData="M0,245 L115,183" />
+    <path android:strokeColor="#8E8E8E" android:strokeWidth="8" android:strokeLineCap="round" android:pathData="M205,135 L320,73" />
+
+    <group android:pivotX="160" android:pivotY="160" android:rotation="-28">
+        <!-- جسم المقاومة -->
+        <path
+            android:fillColor="#D8B07A"
+            android:pathData="M105,128 L215,128 A12,12 0 0,1 227,140 L227,180 A12,12 0 0,1 215,192 L105,192 A12,12 0 0,1 93,180 L93,140 A12,12 0 0,1 105,128 Z" />
+        <!-- لمعة إضاءة -->
+        <path android:fillColor="#EAD0A8" android:pathData="M105,134 L215,134 L215,144 L105,144 Z" />
+        <!-- الحلقات الملونة -->
+        <path android:fillColor="#4E342E" android:pathData="M118,128 L129,128 L129,192 L118,192 Z" />
+        <path android:fillColor="#111111" android:pathData="M142,128 L153,128 L153,192 L142,192 Z" />
+        <path android:fillColor="#E53935" android:pathData="M166,128 L177,128 L177,192 L166,192 Z" />
+        <path android:fillColor="#D4AF37" android:pathData="M196,128 L206,128 L206,192 L196,192 Z" />
+    </group>
+</vector>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ultra Solar</string>
+
+    <string name="search_hint">SEARCH</string>
+    <string name="settings">SETTINGS</string>
+    <string name="language">LANGUAGE</string>
+    <string name="dark_mode">DARK MODE</string>
+    <string name="support_me">SUPPORT ME</string>
+
+    <string name="resistor">RESISTOR</string>
+    <string name="fuse">FUSE</string>
+    <string name="capacitors">CAPACITORS</string>
+    <string name="diode">DIODE</string>
+    <string name="bridge">BRIDGE</string>
+    <string name="ic">IC</string>
+    <string name="mosfet">MOSFET</string>
+    <string name="transistor">TRANSISTOR</string>
+    <string name="igbt">IGBT</string>
+    <string name="inductors">INDUCTORS</string>
+    <string name="coils">COILS</string>
+    <string name="transformer">TRANSFORMER</string>
+    <string name="relay">RELAY</string>
+    <string name="ldr">LDR</string>
+    <string name="varistor">VARISTOR</string>
+    <string name="zener_diode">ZENER DIODE</string>
+    <string name="amplifier">AMPLIFIER</string>
+    <string name="led">LED</string>
+    <string name="switch_component">SWITCH</string>
+    <string name="ntc">NTC</string>
+    <string name="thermistor">THERMISTOR</string>
+
+    <string name="checking_resistors">CHECKING RESISTORS</string>
+    <string name="battery">BATTERY</string>
+    <string name="solar">SOLAR</string>
+    <string name="videos">VIDEOS</string>
+    <string name="cables">CABLES</string>
+    <string name="solar_panel">SOLAR PANEL</string>
+    <string name="electricity">ELECTRICITY</string>
+    <string name="news">NEWS</string>
+
+    <string name="my_video">MY VIDEO</string>
+    <string name="how_to_increase_cell_production">HOW TO INCREASE CELL PRODUCTION?</string>
+
+    <string name="dark_mode_on">ON</string>
+    <string name="dark_mode_off">OFF</string>
+
+    <string name="video_placeholder">Video Thumbnail</string>
+    <string name="news_placeholder">News Item</string>
+    <string name="file_placeholder">File</string>
+
+    <string name="ads">ADS</string>
+
+    <string name="home">HOME</string>
+    <string name="files">FILES</string>
+    <string name="electronics">ELECTRONIC</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">Fullscreen\nContent</string>
+    <string name="cable">Cable</string>
+    <string name="training">TRAINING</string>
+    <string name="skip">SKIP</string>
+
+    <!-- Course Fragment -->
+    <string name="training_paths">Training Paths</string>
+    <string name="training_subtitle">Progressively learn solar power systems, batteries, and electricity</string>
+    <string name="level_1_tag">Level 1 • Beginner</string>
+    <string name="level_1_lessons">8 Lessons</string>
+    <string name="level_1_title">Basics of Electricity &amp; Solar Power</string>
+    <string name="level_1_desc">Voltage and current concepts, system components, and panel types</string>
+
+    <string name="level_2_tag">Level 2 • Intermediate</string>
+    <string name="level_2_lessons">10 Lessons</string>
+    <string name="level_2_title">Load Calculation &amp; System Design</string>
+    <string name="level_2_desc">Battery sizing, cable cross-sections, and series/parallel wiring</string>
+
+    <string name="level_3_tag">Level 3 • Advanced</string>
+    <string name="level_3_lessons">12 Lessons</string>
+    <string name="level_3_title">Hybrid Systems &amp; Troubleshooting</string>
+    <string name="level_3_desc">Inverter programming, Lithium BMS systems, and electrical protection</string>
+
+    <!-- Electronics Fragment -->
+    <string name="beginner_level_title">BEGINNER LEVEL</string>
+    <string name="beginner_intro">Your first gateway to electronics: How to read a PCB and understand each component before practical application.</string>
+    <string name="beginner_details">Welcome to the world of electronics! If this is your first time seeing a printed circuit board (PCB), don’t worry about the many tiny parts; every circuit, no matter how complex, is made of simple component families:\n\n1. How to understand any electronic component?\n• Shape &amp; Board Marking: Next to each part you will find white printed letters (like R for Resistor, C for Capacitor, D for Diode, Q for Transistor, U for ICs).\n• Number of Pins: Two-pin parts usually regulate or store current, while three or more pins handle switching, control, or smart processing.\n\n2. Golden Rule for Beginners:\n• Protection parts: Always placed at the power input (like Fuse and Varistor) to protect the device.\n• Regulation parts: Reduce voltage or block reverse current (like Resistors and Diodes).\n• Storage parts: Temporarily hold electrical charge to smooth current (like Capacitors and Coils).\n\n3. How to start learning step-by-step?\nStart by exploring the Easy Level below to learn the simplest 6 components, then move gradually to Medium and Hard.</string>
+
+    <string name="easy_level_title">EASY LEVEL</string>
+    <string name="easy_summary">Basic Electronic Components: Includes primary elements for controlling current, voltage, and basic protection in circuits (6 items).</string>
+
+    <string name="medium_level_title">MEDIUM LEVEL</string>
+    <string name="medium_summary">Sensing, Control &amp; Inductance: Includes light and thermal sensors, coils, and electromagnetic relays for voltage regulation (7 items).</string>
+
+    <string name="hard_level_title">HARD LEVEL</string>
+    <string name="hard_summary">Power &amp; Integrated Circuits: Includes high-power transistors (MOSFET/IGBT), ICs, transformers, and amplifiers (6 items).</string>
+
+    <!-- Home & Solar -->
+    <string name="ai_ultra_one">AI Ultra One</string>
+    <string name="chat">Chat</string>
+    <string name="solar_history_text">SOLAR ENERGY HISTORY BEGAN IN 1839 WHEN EDMOND BECQUEREL DISCOVERED THE PHOTOVOLTAIC EFFECT; THE FIRST PRACTICAL SILICON CELL FOLLOWED IN 1954. CELLS ARE MADE BY PURIFYING SILICON, MELTING IT INTO INGOTS, AND SLICING IT INTO THIN WAFERS DOPED WITH PHOSPHORUS AND BORON TO CREATE AN ELECTRIC FIELD. PANELS CONSIST OF: SILICON CELLS, TEMPERED GLASS, PROTECTIVE EVA FILM, A BACKSHEET, AN ALUMINUM FRAME, AND A JUNCTION BOX.</string>
+
+
+    <string name="onboarding_solar_desc">SOLAR CHARGING IS ECO-FRIENDLY, LOWERS ELECTRICITY COSTS, AND PROVIDES CLEAN RENEWABLE ENERGY FOR YOUR HOME.</string>
+    <string name="polycrystalline">Polycrystalline</string>
+
+    <string name="solar_info_1">SOLAR ENERGY HISTORY BEGAN IN 1839 WHEN EDMOND BECQUEREL DISCOVERED THE PHOTOVOLTAIC EFFECT; THE FIRST PRACTICAL SILICON CELL FOLLOWED IN 1954. CELLS ARE MADE BY PURIFYING SILICON, MELTING IT INTO INGOTS, AND SLICING IT INTO THIN WAFERS DOPED WITH PHOSPHORUS AND BORON TO CREATE AN ELECTRIC FIELD. PANELS CONSIST OF: SILICON CELLS, TEMPERED GLASS, PROTECTIVE EVA FILM, A BACKSHEET, AN ALUMINUM FRAME, AND A JUNCTION BOX.</string>
+
+    <string name="cable_info_1">POWER CABLES AND ELECTRICAL WIRES ARE CONDUCTORS USED TO TRANSMIT ELECTRICITY SAFELY. WIRES ARE SINGLE CONDUCTORS, WHILE CABLES CONSIST OF MULTIPLE INSULATED WIRES. MADE OF COPPER OR ALUMINUM, THEY FEATURE PVC OR XLPE INSULATION FOR PROTECTION AGAINST HEAT, MOISTURE, AND WEAR.</string>
+
+    <string name="cable_info_2">• WIRE GAUGE SYSTEMS:\n• AWG (US): LOWER NUMBERS MEAN THICKER WIRES &amp; HIGHER CURRENT CAPACITY (E.G., 10 AWG IS THICKER THAN 14 AWG).\n• METRIC (MM²): MEASURED IN SQ MM (E.G., 1.5MM² FOR LIGHTING, 2.5MM² FOR SOCKETS, 4-6MM² FOR ACS AND SOLAR PANELS).</string>
+
+    <string name="battery_info_1">SOLAR BATTERIES STORE EXCESS ELECTRICAL ENERGY GENERATED BY SOLAR PANELS FOR USE AT NIGHT OR DURING POWER OUTAGES. THEY CONVERT CHEMICAL ENERGY INTO DIRECT CURRENT (DC) ELECTRICITY AND ARE RATED BY CAPACITY (AH OR KWH), VOLTAGE (12V, 24V, 48V), AND DEPTH OF DISCHARGE (DOD).</string>
+
+    <string name="dc_solar_cables">DC SOLAR CABLES</string>
+    <string name="building_wires">BUILDING WIRES</string>
+    <string name="flexible_cables">FLEXIBLE CABLES</string>
+
+    <!-- Solar Types -->
+    <string name="monocrystalline">MONOCRYSTALINE</string>
+    <string name="polycrystalline_upper">POLYCRYSTALINE</string>
+    <string name="bifacial_panels">BIFACIAL PANELS</string>
+    <string name="hjt">HJT</string>
+    <string name="perc">PERC</string>
+    <string name="thin_film_panels">THIN FILM PANELS</string>
+    <string name="pipv">PIPV</string>
+
+    <!-- Battery Types -->
+    <string name="battery_acid">ACID</string>
+    <string name="battery_agm">AGM</string>
+    <string name="battery_gel">GEL</string>
+    <string name="battery_carbon">CARBON</string>
+    <string name="battery_tubular">TUBULAR</string>
+    <string name="battery_lithium_ion">LITHIUM-ION</string>
+    <string name="battery_lithium_polymer">LITHIUM-POLYMER</string>
+    <string name="battery_lifepo4">LIFEPO4</string>
+    <string name="battery_alkaline">ALKALINE</string>
+    <string name="battery_nicd">NICD</string>
+
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+
+    <string name="onboarding_desc_1">SOLAR CHARGING IS ECO-FRIENDLY, LOWERS ELECTRICITY COSTS, AND USES FREE SUNLIGHT TO POWER YOUR DEVICES ANYWHERE CLEANLY.</string>
+    <string name="onboarding_desc_2">ELECTRICITY POWERS OUR DAILY LIFE, FUELS TECHNOLOGY, RUNS ESSENTIAL SERVICES, AND DRIVES PROGRESS FOR MODERN SOCIETY.</string>
+    <string name="onboarding_desc_3">THIS APP RAISES AWARENESS ABOUT ELECTRICITY AND SOLAR ENERGY, PROMOTING CLEAN POWER AND HELPING YOU SAVE ENERGY DAILY.</string>
+
+    <string name="search">SEARCH</string>
+    <string name="solar_file_all">SOLAR FILE ALL</string>
+
+    <string name="resistor_bands_count">Bands Count</string>
+    <string name="bands_3">3 Bands</string>
+    <string name="bands_4">4 Bands</string>
+    <string name="bands_5">5 Bands</string>
+    <string name="bands_6">6 Bands</string>
+    <string name="band_1">1st Band</string>
+    <string name="band_2">2nd Band</string>
+    <string name="band_3">3rd Band</string>
+    <string name="multiplier">Multiplier</string>
+    <string name="tolerance">Tolerance</string>
+    <string name="temp_coeff">Temp. Coeff (TC)</string>
+    <string name="calculate_resistor">Calculate Value</string>
+
+    <string name="end">END</string>
+    <string name="complete">COMPLETE</string>
+
+    <string name="diode_step1_title">WHAT IS DIODE</string>
+    <string name="diode_step2_desc">A DIODE IS A SEMICONDUCTOR DEVICE THAT ALLOWS ELECTRIC CURRENT TO FLOW IN ONLY ONE DIRECTION. IT CONSISTS OF TWO TERMINALS: THE ANODE (POSITIVE) AND THE CATHODE (NEGATIVE). DIODES ARE ESSENTIAL FOR CONVERTING AC TO DC POWER (RECTIFICATION) AND PROTECTING CIRCUITS FROM REVERSE VOLTAGE.</string>
+    <string name="diode_step3_title">HOW TO TEST IT</string>
+    <string name="diode_step4_desc">1. TURN THE MULTIMETER DIAL TO DIODE MODE (DIODE SYMBOL/CONTINUITY).\n\n2. CONNECT THE RED LEAD TO THE ANODE (+), AND BLACK TO THE CATHODE (-).\n\n3. FORWARD BIAS: SHOWS A VOLTAGE DROP (AROUND 0.5 TO 0.7V FOR SILICON).\n\n4. REVERSE THE LEADS: THE SCREEN SHOULD READ "OL" (OPEN CIRCUIT).\n\nIF IT BEEPS OR SHOWS VOLTAGE BOTH WAYS, THE DIODE IS FAULTY.</string>
+    <string name="diode_step5_title">WHERE CAN THIS DIODE BE FOUND</string>
+    <string name="diode_step6_desc">1. DIODES ARE FOUND IN ALMOST ALL ELECTRONICS:\n• POWER SUPPLIES &amp; CHARGERS: CONVERTING AC TO DC (BRIDGE RECTIFIER).\n• SMARTPHONES &amp; LAPTOPS: POWER MANAGEMENT &amp; CIRCUIT PROTECTION.\n• TVS &amp; DISPLAYS: BACKLIGHTING (LEDS).\n• SOLAR PANELS: PREVENTING REVERSE CURRENT FLOW.\n• MICROWAVES &amp; ROUTERS: VOLTAGE REGULATION.</string>
+
+    <string name="diode_quiz_title">WHAT IS DIODE</string>
+    <string name="diode_quiz_opt1">ALLOWS CURRENT IN ONE DIRECTION ONLY</string>
+    <string name="diode_quiz_opt2">TWO-TERMINAL COMPONENT THAT BLOCKS REVERSE CURRENT</string>
+    <string name="diode_quiz_opt3">CONVERTS ALTERNATING CURRENT INTO DIRECT CURRENT</string>
+    <string name="level_progress">level 1 / 8</string>
+
+    <string name="competition_level_title">🏆 Competition Challenge (100 Questions)</string>
+    <string name="competition_summary">Test your electronics mastery across 3 levels (Multiple Choice, True/False &amp; 4-Item Matching). Score 20+ to unlock the next level!</string>
+
+    <string name="comp_level_1_title">Level 1 (30 Questions)</string>
+    <string name="comp_level_2_title">Level 2 (35 Questions)</string>
+    <string name="comp_level_3_title">Level 3 (35 Questions)</string>
+    <string name="comp_start">Start</string>
+    <string name="comp_locked">Locked 🔒</string>
+    <string name="comp_score_label">Score: %1$d</string>
+    <string name="comp_screen_title">Competition - Level %1$d</string>
+    <string name="comp_unlock_hint">Score at least 20 in Level %1$d to unlock</string>
+    <string name="comp_level_completed">Competition Level %1$d Completed!</string>
+    <string name="comp_level_unlocked_msg">Great job! Level %1$d is now unlocked.</string>
+    <string name="comp_all_levels_completed">Amazing! You completed all competition levels!</string>
+    <string name="comp_level_failed">Level %1$d Not Passed</string>
+    <string name="comp_level_retry_msg">You need at least 20 correct answers to unlock the next level.\nThis level will repeat next time.</string>
+    <string name="comp_matching_instruction">Tap a component on the left, then tap its matching definition on the right.</string>
+
+    <string name="onboarding_welcome_title">Welcome to Ultra!</string>
+    <string name="onboarding_welcome_desc">Your smart companion to learn electronics, solar energy, and circuit testing.</string>
+    <string name="electronics_locked_msg">Complete Competition Level 1 to unlock the Electronics section</string>
+
+    <string name="course_map_title">Level 1 Map (20 Stations)</string>
+    <string name="ultra_one_name">ULTRA ONE</string>
+    <string name="course_map_completed_all">Graduation! You completed all 20 stations and unlocked Level 2.</string>
+    <string name="course_map_next_hint">Tap Station %1$d: %2$s</string>
+    <string name="station_locked_toast">Complete Station %1$d first to unlock this station!</string>
+    <string name="level2_locked_toast">Complete all 20 stations in Level 1 to unlock Level 2</string>
+    <string name="level3_locked_toast">Complete Level 2 first to unlock Level 3</string>
+    <string name="station_header_format">Station %1$d / 20 • %2$s</string>
+    <string name="btn_next_station">Next Station →</string>
+    <string name="btn_view_certificate">View Completion Certificate ★</string>
+    <string name="workshop_found_counter">Found: %1$d / %2$d</string>
+    <string name="hotspot_wrong_hint">Read the blue data plate carefully, then tap the right value!</string>
+    <string name="drag_drop_hint">Drag or tap the right option here:\n%1$s</string>
+    <string name="drag_wrong_hint">Not suitable for this load! Try another option.</string>
+    <string name="circuit_board_ready">⚡ Experiment Board Ready — Choose an action below</string>
+    <string name="meter_target_label">Target: %1$s</string>
+    <string name="meter_mode_label">Mode: %1$s</string>
+    <string name="meter_ready_text">0.00 READY</string>
+    <string name="btn_probe_text">⚡ Touch Probes (Measure)</string>
+    <string name="btn_swap_polarity"> Swap Probes (Red / Black)</string>
+    <string name="polarity_reversed_hint">A minus (-) sign appeared! Probes are reversed. Tap (Swap Probes) to fix polarity!</string>
+    <string name="meter_wrong_mode_hint">Wrong dial mode for this component. Switch the dial and try again!</string>
+    <string name="ultra_angry_title">ULTRA ONE IS ANGRY!</string>
+    <string name="meter_exploded_msg">You destroyed the multimeter due to the wrong dial selection!\nRestarting the station...</string>
+    <string name="cert_title">Level 1 Completion Certificate </string>
+    <string name="cert_body">ULTRA ONE AI certifies that you successfully completed 20 practical stations in Electricity, Solar Energy, Multimeter Testing, and System Installation.</string>
+    <string name="btn_claim_cert">Return &amp; Unlock Level 2 →</string>
+
+</resources>

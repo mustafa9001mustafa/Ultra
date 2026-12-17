@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="190dp"
+    android:viewportWidth="320"
+    android:viewportHeight="190">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M34,0 L286,0 A34,34 0 0,1 320,34 L320,156 A34,34 0 0,1 286,190 L34,190 A34,34 0 0,1 0,156 L0,34 A34,34 0 0,1 34,0 Z" />
+
+    <!-- قلب الفيريت الأصفر -->
+    <path android:fillColor="#424242" android:pathData="M122,22 L198,22 L198,84 L122,84 Z" />
+    <path android:fillColor="#FBC02D" android:pathData="M136,30 L184,30 L184,76 L136,76 Z" />
+
+    <!-- الرمز الهندسي للمحول (ملف ابتدائي + خطين قلب + ملف ثانوي) -->
+    <path android:strokeColor="#4A4A4A" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M100,114 L132,114 A10,10 0 0,1 132,134 A10,10 0 0,1 132,154 A10,10 0 0,1 132,174 L100,174" />
+    <path android:strokeColor="#4A4A4A" android:strokeWidth="4" android:pathData="M155,110 L155,178 M165,110 L165,178" />
+    <path android:strokeColor="#4A4A4A" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M220,114 L188,114 A10,10 0 0,0 188,134 A10,10 0 0,0 188,154 A10,10 0 0,0 188,174 L220,174" />
+</vector>

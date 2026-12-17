@@ -1,0 +1,17 @@
+<resources>
+
+    <style name="Widget.Theme.Ultra.ButtonBar.Fullscreen" parent="">
+        <item name="android:background">@color/black_overlay</item>
+        <item name="android:buttonBarStyle">?android:attr/buttonBarStyle</item>
+        <item name="android:fontFamily">@font/firjar_regular</item>
+        <item name="fontFamily">@font/firjar_regular</item>
+    </style>
+
+    <style name="RoundedVideoImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22dp</item>
+    </style>
+
+
+</resources>
+

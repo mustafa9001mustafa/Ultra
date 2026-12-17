@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+
+    <path android:fillColor="#DCDCDC" android:pathData="M42,0 L278,0 A42,42 0 0,1 320,42 L320,278 A42,42 0 0,1 278,320 L42,320 A42,42 0 0,1 0,278 L0,42 A42,42 0 0,1 42,0 Z" />
+
+    <group android:pivotX="160" android:pivotY="160" android:rotation="-25">
+        <!-- الأرجل المعدنية -->
+        <path android:fillColor="#8E8E93" android:pathData="M140,195 L148,195 L148,295 L140,295 Z" />
+        <path android:fillColor="#8E8E93" android:pathData="M172,195 L180,195 L180,275 L172,275 Z" />
+
+        <!-- جسم المكثف -->
+        <path android:fillColor="#1C2833" android:pathData="M110,65 L210,65 L210,195 A12,12 0 0,1 198,207 L122,207 A12,12 0 0,1 110,195 Z" />
+        <!-- لمعة -->
+        <path android:fillColor="#34495E" android:pathData="M122,72 L136,72 L136,200 L122,200 Z" />
+        <!-- شريط السالب الفضي -->
+        <path android:fillColor="#BDC3C7" android:pathData="M182,65 L202,65 L202,205 L182,205 Z" />
+        <!-- القمة المعدنية الفضية -->
+        <path android:fillColor="#D5D8DC" android:pathData="M110,65 A50,14 0 1,0 210,65 A50,14 0 1,0 110,65 Z" />
+    </group>
+</vector>
